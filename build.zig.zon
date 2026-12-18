@@ -1,0 +1,11 @@
+.{
+    .name = .fsr2,
+    .version = "2.2.1",
+    .fingerprint = 0xbc60eb3ea24e65a7,
+    .minimum_zig_version = "0.17.1",
+    .paths = .{
+        "build.zig.zon",
+        "LICENSE.txt",
+        "src/ffx-fsr2-api/shaders",
+    },
+}
