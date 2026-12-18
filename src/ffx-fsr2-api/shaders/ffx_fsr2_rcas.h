@@ -40,7 +40,9 @@ FfxFloat32x4 FsrRcasLoadF(FfxInt32x2 p)
 
 void FsrRcasInputF(inout FfxFloat32 r, inout FfxFloat32 g, inout FfxFloat32 b) {}
 
+#if !defined(FFX_FSR2_NESTED_INCLUDES_DONE)
 #include "ffx_fsr1.h"
+#endif
 
 
 void CurrFilter(FFX_MIN16_U2 pos)

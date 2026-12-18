@@ -165,7 +165,9 @@ FfxFloat16x4 SpdReduce4H(FfxFloat16x4 v0, FfxFloat16x4 v1, FfxFloat16x4 v2, FfxF
 }
 #endif
 
+#if !defined(FFX_FSR2_NESTED_INCLUDES_DONE)
 #include "ffx_spd.h"
+#endif
 
 void ComputeAutoExposure(FfxUInt32x3 WorkGroupId, FfxUInt32 LocalThreadIndex)
 {
