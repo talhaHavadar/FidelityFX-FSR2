@@ -85,7 +85,7 @@ void SPD_ResetAtomicCounter()
 
 void SpdDownsample(FfxUInt32x2 workGroupID, FfxUInt32 localInvocationIndex, FfxUInt32 mips, FfxUInt32 numWorkGroups, FfxUInt32 slice, FfxUInt32x2 workGroupOffset);
 @include ../ffx_fsr2_compute_luminance_pyramid.h
-#define barrier() { memoryBarrierBuffer(); barrier(); }
+#define barrier() { memoryBarrier(); barrier(); }
 @include ../ffx_spd.h
 
 layout(local_size_x = 256, local_size_y = 1, local_size_z = 1) in;
